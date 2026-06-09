@@ -1,0 +1,277 @@
+﻿.outer {
+    width: 1000px;
+    height:1000px;
+    margin: 0 auto;
+    /* background-color: rgb(248, 192, 87); */
+    border: 2px solid transparent;
+    border-radius: 10px;
+}
+.facesection{
+    width: 1000px;
+    height: 500px;
+    margin: 0 auto;
+    background-color: rgb(163, 208, 251);
+    border: 2px solid transparent;
+    position: relative;
+}
+.face {
+    width: 440px;
+    height: 450px;
+    margin: 0 auto;
+    border: 2px solid black;
+    /* position: relative; */
+    border-radius: 50% ;
+    margin-top: 120px;
+    background-color: rgb(77, 159, 247);
+}
+.subface {
+    width: 360px;
+    height: 350px;
+    margin: 70px auto;
+    border: 2px solid black;
+    position: relative;
+    border-radius: 50% ;
+    background-color: rgb(255, 255, 255);
+}
+.eye1 {
+    width: 70px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    margin: -20px 0px 0px 60px;
+}
+.eye2 {
+    width: 70px;
+    height: 100px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: absolute;
+    margin: -20px 0px 0px 230px;
+}
+.eyeball {
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    margin: 35px 0px 0px 20px;
+}
+.nose{
+    width: 50px;
+    height: 30px;
+    background-color: red;
+    position: absolute;
+    margin: 100px  150px;
+    border-radius: 50%;
+
+}
+.whitedot {
+    width: 20px;
+    height: 20px;
+    background-color: rgba(255, 255, 255, 0.977);
+    position: absolute;
+    margin: 4px  18px;
+    border-radius: 50%;
+    filter: blur(5px);
+}
+.mouth {
+    width: 200px;
+    height: 50px;
+    border: 2px solid black;
+    position: absolute;
+    margin: 190px  77px;
+    border-radius: 50%;
+    background-color: rgb(240, 92, 92);
+   
+
+}
+.tongue {
+    width: 120px;
+    height: 40px;
+    border: 2px solid transparent;
+    background-color: rgb(203, 32, 32);
+    position: absolute;
+    margin: 10px  40px;
+    border-radius: 50%;
+    filter: blur(4px);
+}
+
+/* now body section start */
+.bodysection {
+    width: 1000px;
+    height: 500px;
+    margin: 0 auto;
+    background-color: rgb(163, 208, 251);
+    border: 2px solid transparent;
+    /* position: absolute; */
+    display: flex;
+}
+
+.bottompart{
+    width: 440px;
+    height: 450px;
+    margin: 0 auto;
+    /* background-color: rgb(218, 244, 54); */
+    border: 2px solid transparent;
+    position: relative;
+    display: inline;
+
+}
+
+.subbody {
+    width: 360px;
+    height: 350px;
+    margin: -10px 35px;
+    border: 2px solid black;
+    position: relative;
+    border-radius: 20% 20% 10% 10%;
+    background-color: rgb(77, 159, 247);
+}
+.bell{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(236, 212, 53);
+    border: 2px solid black;
+    position: absolute;
+    margin: -20px 150px;
+    border-radius: 50%;
+}
+.collar{
+    width: 300px;
+    height: 20px;
+    background-color: red;
+    border: 2px solid black;
+    position: absolute;
+    margin: 0px 30px;
+    border-radius: 30% 30% 0% 0%;
+}
+.bellballdot {
+    width: 20px;
+    height: 20px;
+    background-color: rgba(146, 144, 11, 0.977);
+    position: absolute;
+    margin: 30px 13px;
+    border-radius: 50%;
+    border: 2px solid black;
+    
+}
+.pocketarea {
+    width: 300px;
+    height: 270px;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+    /* position:; */
+    margin: 20px 30px;
+    border-radius:30% 30% 50% 50%;
+}
+.pocket{
+    width:200px ;
+    height:100px ;
+    position: absolute;
+    border: 2px solid black;
+    margin: 120px 50px;
+    border-radius: 10% 10% 50% 50%;
+}
+.legs{
+    width: 300px;
+    height: 110px;
+    margin-top: 55px;
+    margin-left: 30px;
+    border: 2px solid transparent;
+    position: relative;
+    /* display: flex; */
+    /* border-radius: 20%; */
+    /* background-color: rgb(182, 247, 77); */
+
+}
+.legset{
+     width: 300px;
+    height: 50px;
+    position: relative;
+    
+}
+.leg1{
+    width: 80px;
+    height: 50px;
+    float: left;
+    border: 2px solid black;
+    background-color:rgb(77, 159, 247) ;
+}
+.leg2{
+    border: 2px solid black;
+    width: 80px;
+    height: 50px;
+    float: right;
+    background-color:rgb(77, 159, 247) ;
+
+}
+.footset{
+    width: 300px;
+    height: 50px;
+    position:absolute;
+    
+
+}
+.foot1{
+    width: 80px;
+    height: 20px;
+    border: 2px solid black;
+    float: left;
+    background-color: white;
+    border-radius:0 0 50% 50%;
+    margin-top: 0px ;
+}
+.foot2{
+    width: 80px;
+    height: 20px;
+    border: 2px solid black;
+    float: right;
+    background-color: white;
+    border-radius:0 0 50% 50%;
+    margin-top: 0px ;
+}
+
+.leftpart{
+    width: 250px;
+    height: 50px;
+    margin: 4% 120px;
+    border-radius: 20% 10% 10% 20% ;
+    position:absolute;
+    background-color: rgb(77, 159, 247);
+    border: 2px solid black;
+    
+}
+.handend1{
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    position: absolute;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: -10px;
+}
+
+.rightpart{
+    width: 250px;
+    height: 50px;
+    margin:  -65% 330px;
+    border-radius: 5% 20% 20% 5% ;
+    /* position:relative; */
+    background-color: rgb(77, 159, 247);
+    border: 2px solid black;
+   
+    
+}
+.handend2{
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    position: absolute;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 220px;
+   
+}
